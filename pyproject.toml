@@ -1,0 +1,14 @@
+[project]
+name = "Comfy-WinkyUpscaler-2"
+version = "1.0.0"
+description = "ComfyUI custom nodes for WinkyUpscaler 2 (WinkyNet) 4x image super-resolution"
+authors = [{ name = "ussoewwin" }]
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+
+[project.urls]
+Repository = "https://github.com/ussoewwin/Comfy-WinkyUpscaler-2"
+
+[tool.comfy]
+PublisherId = "ussoewwin"
+DisplayName = "Comfy-WinkyUpscaler-2"
