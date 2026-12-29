@@ -56,7 +56,7 @@ This repository is a ComfyUI integration of **WinkyUpscaler 2**, created by **Lu
 - **Upstream code and weights:** Apache License 2.0, Copyright 2026 Luca Castelli (zyromay / Winky, https://getwinky.me).
 - **Copied unmodified from upstream:** `winkynet.py`, `weights/WinkyUpscaler2-Detailed_x4.safetensors` and `weights/WinkyUpscaler2-Fast_x4.safetensors` (the two safetensors checksums in [`weights/SHA256SUMS.txt`](weights/SHA256SUMS.txt) match the upstream `weights/SHA256SUMS.txt`).
 - **Added by this repository:** the ComfyUI node integration (`__init__.py`, `nodes.py`) and the packaging files (`pyproject.toml`, `requirements.txt`, `README.md`), also released under Apache-2.0, Copyright 2026 ussoewwin.
-- [`LICENSE`](LICENSE) is the upstream Apache License 2.0 text. [`NOTICE`](NOTICE) keeps the upstream notice and records these additions.
+- [`LICENSE`](LICENSE) contains the Apache License 2.0 text with the copyright holders recorded in its appendix (`Copyright 2026 Luca Castelli (zyromay / Winky)` and `Copyright 2026 ussoewwin`). [`NOTICE`](NOTICE) keeps the upstream notice and records these additions.
 
 The upstream README states the following under "Transparency & License":
 
