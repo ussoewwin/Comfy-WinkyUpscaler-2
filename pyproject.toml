@@ -1,6 +1,6 @@
 [project]
 name = "Comfy-WinkyUpscaler-2"
-version = "1.0.0"
+version = "1.0.1"
 description = "ComfyUI custom nodes for WinkyUpscaler 2 (WinkyNet) 4x image super-resolution: local GPU/CPU inference with bundled Detailed (10.21M) and Fast (1.62M) models and tiled processing."
 authors = [
     { name = "ussoewwin" },
@@ -17,6 +17,7 @@ Repository = "https://github.com/ussoewwin/Comfy-WinkyUpscaler-2"
 [tool.comfy]
 PublisherId = "ussoewwin"
 DisplayName = "Comfy-WinkyUpscaler-2"
+Icon = "https://raw.githubusercontent.com/ussoewwin/Comfy-WinkyUpscaler-2/main/icon.png"
 includes = ["weights"]
 
 [tool.setuptools]
