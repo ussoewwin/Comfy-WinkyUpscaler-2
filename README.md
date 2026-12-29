@@ -27,8 +27,16 @@ Then restart ComfyUI. `safetensors` is the only extra dependency and is already 
 
 ## Usage
 
-1. Add **WinkyUpscaler 2 Loader** and choose `Detailed` or `Fast`.
-2. Add **WinkyUpscaler 2 Upscale (4x)**, connect your image to `image` and the loader output to `winky_model`.
+1. Add **Load Image** and choose an input image.
+2. Add **WinkyUpscaler 2 Loader** and choose `Detailed` or `Fast`.
+3. Add **WinkyUpscaler 2 Upscale (4x)**, connect `IMAGE` from **Load Image** to `image`, and `winky_model` from the loader to `winky_model`.
+4. Connect the `image` output to **Save Image** and run the prompt.
+
+<img src="png/node.png" alt="WinkyUpscaler 2 example workflow in ComfyUI: Load Image to WinkyUpscaler 2 Loader and WinkyUpscaler 2 Upscale (4x) to Save Image" width="880">
+
+In the screenshot above, a `768 x 768` input (`zimage_test_00001_.png`) goes through `WinkyUpscaler 2 Loader` (`model_name = Detailed`) and `WinkyUpscaler 2 Upscale (4x)` (`tile_size = 1024`, `tile_pad = 32`) into `Save Image`, producing a `3072 x 3072` output (`768 * 4`).
+
+Here `tile_size` is set to `1024`, which is larger than the `768`-pixel input edge, so the image is processed as a single tile. For larger inputs, smaller tiles lower peak VRAM use and larger tiles reduce the number of tile passes. `tile_pad` pixels around each tile give the network context and are discarded from the output.
 
 Input: RGB or RGBA `IMAGE` tensor, float in `[0, 1]` (standard ComfyUI image format). A 4th alpha channel is upscaled separately with bilinear interpolation and reattached.
 
