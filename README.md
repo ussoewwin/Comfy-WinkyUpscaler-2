@@ -32,7 +32,7 @@ Then restart ComfyUI. `safetensors` is the only extra dependency and is already 
 3. Add **WinkyUpscaler 2 Upscale (4x)**, connect `IMAGE` from **Load Image** to `image`, and `winky_model` from the loader to `winky_model`.
 4. Connect the `image` output to **Save Image** and run the prompt.
 
-<img src="png/node.png" alt="WinkyUpscaler 2 example workflow in ComfyUI: Load Image to WinkyUpscaler 2 Loader and WinkyUpscaler 2 Upscale (4x) to Save Image" width="880">
+<img src="png/node.png" alt="WinkyUpscaler 2 example workflow in ComfyUI: Load Image to WinkyUpscaler 2 Loader and WinkyUpscaler 2 Upscale (4x) to Save Image" width="500">
 
 In the screenshot above, a `768 x 768` input (`zimage_test_00001_.png`) goes through `WinkyUpscaler 2 Loader` (`model_name = Detailed`) and `WinkyUpscaler 2 Upscale (4x)` (`tile_size = 1024`, `tile_pad = 32`) into `Save Image`, producing a `3072 x 3072` output (`768 * 4`).
 
