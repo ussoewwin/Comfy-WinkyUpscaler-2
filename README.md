@@ -1,7 +1,7 @@
 # Comfy-WinkyUpscaler-2
 
 <p align="center">
-  <img src="image.png" width="512" alt="Comfy-WinkyUpscaler-2">
+  <img src="image.png" width="300" alt="Comfy-WinkyUpscaler-2">
 </p>
 
 ComfyUI custom nodes for [WinkyUpscaler 2](https://github.com/zyromay/WinkyUpscaler-2) — fast 4× image super-resolution with the WinkyNet models.
